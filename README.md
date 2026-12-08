@@ -51,6 +51,10 @@ Refer the programs [fighter_id10.py](https://github.com/santakd/fighter/blob/mai
 - Final test accuracy: **44.4%** (719/1620 correct)
 - This is already respectable for an 81-class fine-grained task with real-world photos and no extra tricks (e.g., no ensemble, no TTA, no advanced loss like ArcFace).
 
+**Diagrammatic Representation**:
+
+![Diagram](https://github.com/santakd/fighter/blob/main/fighter.png)
+
 **Why it’s valuable**:
 This is not just a toy project — it’s a realistic pipeline for real-world fine-grained recognition (military, aviation, wildlife, product identification). The code is modular, reproducible, and easy to extend (e.g., swap backbone to EfficientNet-B4, add Mixup, enable TTA, etc.).
 
